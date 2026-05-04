@@ -1,0 +1,24 @@
+# OS 관련 파일
+.DS_Store
+Thumbs.db
+
+# 에디터 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js 관련
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# TailwindCSS 빌드 결과물
+resume/output.css
+
+# 환경 설정 파일
+.env
+.env.local
+
+# 로그 파일
+*.log
